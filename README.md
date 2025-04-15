@@ -1,6 +1,6 @@
 # 💜 DiscordCleanser
 
-> Ferramenta moderna para apagar mensagens do Discord com interface dark personalizada.
+> Ferramenta moderna para apagar mensagens do Discord com interface dark e foco em personalização.
 
 ![badge](https://img.shields.io/badge/feito%20por-yrvt-8855ff?style=flat-square)
 
@@ -8,37 +8,48 @@
 
 ## ✨ Funcionalidades
 
-- 🧹 Limpeza em massa de mensagens (somente suas)
-- 🔓 Abrir DMs com todos os amigos
-- 🔒 Fechar todas as DMs
-- 🧼 **Clear All**: Apaga suas mensagens em todas as DMs e fecha elas automaticamente
-- 💬 Log de ações em tempo real
-- 🌙 Interface escura com destaques em roxo
+- 🧹 Apaga mensagens em massa (somente suas)
+- 🔓 Abre DMs com todos os amigos
+- 🔒 Fecha todas as DMs abertas
+- 🧼 **Clear All**: apaga e fecha todas as DMs automaticamente
+- 💬 Log em tempo real
+- 🌙 Interface dark com destaques roxos
+- ⚡ Executável leve e direto ao ponto
 
 ---
 
 ## 📥 Download
 
-Baixe a versão `.exe` diretamente na aba de [Releases](https://github.com/RevoltadoxDK/DiscordCleanser/releases).
+Baixe o arquivo `.exe` na aba de [Releases](https://github.com/RevoltadoxDK/DiscordCleanser/releases) do GitHub.
 
-> ⚠️ Lembre-se: você precisa do **seu token do Discord** para usar.  
-> Utilize com responsabilidade e **nunca compartilhe seu token**.
-
----
-
-## 📸 Print da interface
-
-![screenshot](https://github.com/RevoltadoxDK/DiscordCleanser/raw/main/print.png)
+> ⚠️ Você precisará do **seu token do Discord**  
+> ⚠️ Use apenas com sua própria conta — **não compartilhe seu token**
 
 ---
 
-## 📜 Licença
+## 📸 Interface
 
-MIT © [yrvt](https://github.com/RevoltadoxDK)
+<img src="https://github.com/RevoltadoxDK/DiscordCleanser/raw/main/interface.png" width="600">
 
 ---
 
-## 💻 Código-fonte
+## 📘 Sobre o Projeto
 
-Disponível em:  
-👉 [github.com/RevoltadoxDK/DiscordCleanser](https://github.com/RevoltadoxDK/DiscordCleanser)
+<img src="https://github.com/RevoltadoxDK/DiscordCleanser/raw/main/sobre.png" width="600">
+
+---
+
+## 🔐 Licença
+
+Distribuído sob a licença MIT.  
+Veja [`LICENSE`](LICENSE) para mais detalhes.
+
+---
+
+## 👤 Desenvolvido por
+
+**yrvt**  
+🔗 [https://github.com/RevoltadoxDK](https://github.com/RevoltadoxDK)
+
+> Código-fonte e .exe disponíveis gratuitamente.  
+> Projeto feito com 💜 por amor a usabilidade e estética.

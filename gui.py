@@ -1,5 +1,5 @@
 # DiscordCleanser - Interface gráfica
-# Desenvolvido por yrvt • github.com/RevoltadoxDK
+# Desenvolvido por yrvt
 
 from PyQt5.QtWidgets import (
     QWidget, QVBoxLayout, QLabel, QLineEdit, QPushButton,
@@ -16,7 +16,7 @@ class MainWindow(QWidget):
     def __init__(self):
         super().__init__()
         self.setWindowTitle("DiscordCleanser • Feito por yrvt")
-        self.setFixedSize(600, 590)
+        self.setFixedSize(600, 640)
         self.setWindowIcon(QIcon("icon.ico"))
         self.set_dark_theme()
         self.setup_ui()
@@ -26,10 +26,22 @@ class MainWindow(QWidget):
         font = QFont("Segoe UI", 10)
         self.setFont(font)
 
-        # Token
+        # --- Token com botão de visibilidade ---
+        token_layout = QHBoxLayout()
         self.token_input = self._styled_input("Seu Token do Discord")
+        self.token_input.setEchoMode(QLineEdit.Password)  # Oculta por padrão
+
+        self.toggle_token_button = QPushButton("👁")
+        self.toggle_token_button.setFixedWidth(40)
+        self.toggle_token_button.setCheckable(True)
+        self.toggle_token_button.setStyleSheet(self._button_style())
+        self.toggle_token_button.clicked.connect(self.toggle_token_visibility)
+
+        token_layout.addWidget(self.token_input)
+        token_layout.addWidget(self.toggle_token_button)
+
         layout.addWidget(self._styled_label("🔑 Token:"))
-        layout.addWidget(self.token_input)
+        layout.addLayout(token_layout)
 
         # Canal
         self.channel_input = self._styled_input("ID do Canal")
@@ -119,6 +131,14 @@ class MainWindow(QWidget):
                 background-color: #3a3a3a;
             }
         """
+
+    def toggle_token_visibility(self):
+        if self.toggle_token_button.isChecked():
+            self.token_input.setEchoMode(QLineEdit.Normal)
+            self.toggle_token_button.setText("🙈")
+        else:
+            self.token_input.setEchoMode(QLineEdit.Password)
+            self.toggle_token_button.setText("👁")
 
     def start_deletion(self):
         token = self.token_input.text().strip()

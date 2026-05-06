@@ -179,6 +179,11 @@ class MainWindow(QMainWindow):
         self.setWindowFlags(Qt.FramelessWindowHint)
         self.setAttribute(Qt.WA_TranslucentBackground)
         self.setMinimumSize(1100, 750)
+        
+        # Definir ícone da janela se existir
+        if os.path.exists("icon.ico"):
+            self.setWindowIcon(QIcon("icon.ico"))
+            
         self.container = QWidget(); self.container.setStyleSheet("background: #111214; border-radius: 20px; border: 1px solid #1e1f22;")
         self.setCentralWidget(self.container)
         self.main_layout = QVBoxLayout(self.container); self.main_layout.setContentsMargins(0,0,0,0)
@@ -262,7 +267,7 @@ class MainWindow(QMainWindow):
         self.i_ch = ModernInput("Channel ID")
         hb = QHBoxLayout(); b1 = ModernButton("🧼 LIMPAR CANAL", True); b1.clicked.connect(lambda: self.run("delete")); b2 = ModernButton("💔 UNFRIEND ALL"); b2.clicked.connect(lambda: self.run("unfriend"))
         hb.addWidget(b1); hb.addWidget(b2); l.addLayout(hb)
-        hb2 = QHBoxLayout(); b3 = ModernButton("🚪 LEAVE ALL GUILDS"); b3.clicked.connect(lambda: self.run("leave")); b4 = ModernButton("🔒 FECHAR DMs"); b4.clicked.connect(lambda: self.run("unfriend")) # simplified
+        hb2 = QHBoxLayout(); b3 = ModernButton("🚪 LEAVE ALL GUILDS"); b3.clicked.connect(lambda: self.run("leave")); b4 = ModernButton("🔒 FECHAR DMs"); b4.clicked.connect(lambda: self.run("clear_dms"))
         hb2.addWidget(b3); hb2.addWidget(b4); l.addLayout(hb2); l.addStretch(); return w
 
     def p_set(self):

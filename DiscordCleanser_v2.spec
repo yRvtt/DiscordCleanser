@@ -22,7 +22,7 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name='DiscordCleanser',
+    name='DiscordCleanser_v2',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,

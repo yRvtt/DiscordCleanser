@@ -1,55 +1,76 @@
-# 💜 DiscordCleanser
+<!--
+  RevoltadoxDK / DiscordCleanser
+  Projeto educacional / open-source
+-->
 
-> Ferramenta moderna para apagar mensagens do Discord com interface dark e foco em personalização.
+<h1 align="center">DiscordCleanser</h1>
 
-![badge](https://img.shields.io/badge/feito%20por-yrvt-8855ff?style=flat-square)
+<p align="center">
+  <em>Estudo em Python + PyQt5 sobre como construir uma GUI de chamadas REST autenticadas.</em><br>
+  <sub>Projeto educacional / open-source — leia o aviso abaixo antes de usar.</sub>
+</p>
 
----
-
-## ✨ Funcionalidades
-
-- 🧹 Apaga mensagens em massa (somente suas)
-- 🔓 Abre DMs com todos os amigos
-- 🔒 Fecha todas as DMs abertas
-- 🧼 **Clear All**: apaga e fecha todas as DMs automaticamente
-- 💬 Log em tempo real
-- 🌙 Interface dark com destaques roxos
-- ⚡ Executável leve e direto ao ponto
-
----
-
-## 📥 Download
-
-Baixe o arquivo `.exe` na aba de [Releases](https://github.com/RevoltadoxDK/DiscordCleanser/releases) do GitHub.
-
-> ⚠️ Você precisará do **seu token do Discord**  
-> ⚠️ Use apenas com sua própria conta — **não compartilhe seu token**
+<p align="center">
+  <img src="https://img.shields.io/badge/python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyQt5-GUI-41CD52?style=for-the-badge&logo=qt&logoColor=white" />
+  <img src="https://img.shields.io/badge/license-MIT-yellow?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/educational-only-blue?style=for-the-badge" />
+</p>
 
 ---
 
-## 📸 Interface
+## Aviso importante
 
-<img src="https://github.com/RevoltadoxDK/DiscordCleanser/raw/main/interface.png" width="600">
+> **Este repositorio e um exercicio academico** sobre como uma GUI em Python conversa com APIs REST autenticadas, threading com `QThread`, organizacao de codigo em modulos e empacotamento com PyInstaller.
+>
+> O codigo demonstra requisicoes a endpoints da API HTTP do Discord. **A automacao de uma conta de usuario (self-bot) e proibida pelos [Termos de Servico do Discord](https://discord.com/terms)**. Usar ferramentas como esta em uma conta real pode resultar em **banimento permanente** da sua conta Discord.
+>
+> Nao use este software em conta real. Para apagar mensagens em massa de forma legitima, prefira:
+>
+> - Excluir manualmente a conversa pela interface oficial
+> - Usar o **Data Privacy** do Discord para solicitar exclusao de dados
+> - Usar **bots oficiais** (com Bot Token, nao User Token) em servidores em que voce e admin
+>
+> O autor disponibiliza o codigo apenas como referencia tecnica. **Voce assume toda a responsabilidade pelo uso.**
 
----
+## O que se aprende lendo o codigo
 
-## 📘 Sobre o Projeto
+| Topico | Onde |
+|---|---|
+| Janelas PyQt5 com layout escuro custom | `gui.py` |
+| Worker em thread para nao travar a UI | `worker.py` |
+| Chamadas HTTP com `requests` + headers de autenticacao | `deleter.py`, `dm_tools.py` |
+| Empacotamento em `.exe` com PyInstaller | `DiscordCleanser.spec` |
+| Carregar e mostrar token oculto (`QLineEdit.Password`) | `gui.py` |
 
-<img src="https://github.com/RevoltadoxDK/DiscordCleanser/raw/main/sobre.png" width="600">
+## Estrutura
 
----
+```
+DiscordCleanser/
+├── main.py           # entrypoint (carrega a GUI)
+├── gui.py            # PyQt5 - janela principal
+├── worker.py         # QThread que processa em background
+├── deleter.py        # exemplo: requests autenticadas DELETE
+├── dm_tools.py       # exemplo: requests autenticadas POST/GET
+├── about.py          # janela "sobre"
+├── icon.ico
+├── interface.png
+└── sobre.png
+```
 
-## 🔐 Licença
+## Como rodar (estudo local)
 
-Distribuído sob a licença MIT.  
-Veja [`LICENSE`](LICENSE) para mais detalhes.
+```bash
+git clone https://github.com/RevoltadoxDK/DiscordCleanser.git
+cd DiscordCleanser
+pip install PyQt5 requests
+python main.py
+```
 
----
+## Licenca
 
-## 👤 Desenvolvido por
+[MIT](LICENSE). Livre para estudar e adaptar — **respeite os ToS das plataformas que voce automatizar.**
 
-**yrvt**  
-🔗 [https://github.com/RevoltadoxDK](https://github.com/RevoltadoxDK)
+## Autor
 
-> Código-fonte e .exe disponíveis gratuitamente.  
-> Projeto feito com 💜 por amor a usabilidade e estética.
+**Arthur (yRvt)** — [@RevoltadoxDK](https://github.com/RevoltadoxDK) · [yrvt.com.br](https://yrvt.com.br)

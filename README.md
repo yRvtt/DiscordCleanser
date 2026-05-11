@@ -71,4 +71,4 @@ O uso de self-bots viola os Termos de Serviço do Discord. Esta ferramenta foi c
 ---
 
 ## ⭐ Créditos
-Desenvolvido por [RevoltadoxDK](https://github.com/RevoltadoxDK/DiscordCleanser)
+Desenvolvido por [RevoltadoxDK](https://github.com/yRvtt/DiscordCleanser)
